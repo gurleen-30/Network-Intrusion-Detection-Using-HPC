@@ -1,0 +1,1 @@
+Store architecture diagrams, dataset notes, experiment logs, meeting decisions, and final documentation here.

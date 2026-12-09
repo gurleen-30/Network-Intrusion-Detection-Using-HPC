@@ -1,0 +1,1 @@
+Place OpenMP C/C++ source files here. Compile and run only in an environment with a compatible compiler and OpenMP support.

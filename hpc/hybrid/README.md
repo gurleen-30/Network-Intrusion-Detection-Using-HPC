@@ -1,0 +1,1 @@
+Place hybrid MPI + OpenMP implementations here. Add only after MPI and OpenMP components have been tested independently.
