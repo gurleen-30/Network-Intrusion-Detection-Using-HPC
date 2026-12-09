@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HPC-Based Intrusion Detection System (HPC-IDS)
 
 A modular Network Intrusion Detection System project combining machine learning and HPC parallel processing.
@@ -20,3 +21,6 @@ python main.py
 ```
 
 HPC/MPI components may need to be run in the C-DAC cluster environment with its supported MPI modules.
+=======
+# Network-Intrusion-Detection-Using-HPC
+>>>>>>> 97564330faa96194f29c88cb294c8ee4e77ba00b
